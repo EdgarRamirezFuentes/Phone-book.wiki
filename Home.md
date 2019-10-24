@@ -6,5 +6,5 @@
 - [ANÁLISIS DE LAS ESTRUCTURAS DE DATOS](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/5.-AN%C3%81LISIS-DE-LAS-ESTRUCTURAS-DE-DATOS)
 - [FUENTES DE INFORMACIÓN](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/FUENTES-DE-INFORMACI%C3%93N)
 
-FECHA DE ÚLTIMA MODIFICACIÓN: **23/10/2019.**
+FECHA DE ÚLTIMA MODIFICACIÓN: **24/10/2019.**
 
