@@ -4,7 +4,7 @@
 - [VISIÓN](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/3.-VISI%C3%93N)
 - [ANÁLISIS DEL PROBLEMA](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/4.-AN%C3%81LISIS-DEL-PROBLEMA)
 - [ANÁLISIS DE LAS ESTRUCTURAS DE DATOS](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/5.-AN%C3%81LISIS-DE-LAS-ESTRUCTURAS-DE-DATOS)
-- [FUENTES DE INFORMACIÓN](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/FUENTES-DE-INFORMACI%C3%93N)
+- [FUENTES DE INFORMACIÓN](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/6.-FUENTES-DE-INFORMACI%C3%93N)
 
 FECHA DE ÚLTIMA MODIFICACIÓN: **24/10/2019.**
 
