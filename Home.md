@@ -1,1 +1,4 @@
-Welcome to the Proyecto-Final-Estructuras-De-Datos-ESCOM wiki!
+# WIKI DE PROYECTO FINAL DE ESTRUCTURAS DE DATOS.
+
+FECHA DE ÚLTIMA MODIFICACIÓN: **23/10/2019.**
+
