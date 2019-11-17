@@ -7,5 +7,5 @@
 - [CÁLCULOS DE EFICIENCIA DE ALMACENAMIENTO](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/6.-C%C3%81LCULOS-DE-EFICIENCIA-DE-ALMACENAMIENTO.)
 - [FUENTES DE INFORMACIÓN](https://github.com/EdgarRamirezFuentes/Proyecto-Final-Estructuras-De-Datos-ESCOM/wiki/7.-FUENTES-DE-INFORMACI%C3%93N)
 
-FECHA DE ÚLTIMA MODIFICACIÓN: **24/10/2019.**
+FECHA DE ÚLTIMA MODIFICACIÓN: **17/11/2019.**
 
